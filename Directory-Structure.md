@@ -22,10 +22,38 @@ $GITHUB_REPOSITORY
 │   │   └── welcome.php
 │   ├── index.php
 │   └── webhook.php
+├── db
+│   ├── functions-procedures
+│   │   ├── CreateRepo.sql
+│   │   ├── CreateServer.sql
+│   │   ├── CreateServerPriority.sql
+│   │   ├── CreateUpdateRemoveClient.sql
+│   │   ├── GetClient.sql
+│   │   ├── ServerGetJobInfo.sql
+│   │   ├── ServerGetPriority.sql
+│   │   ├── ServerGetPublicKey.sql
+│   │   ├── ServerReserveJob.sql
+│   │   ├── ServerSetJobDone.sql
+│   │   ├── ServerSetPriority.sql
+│   │   └── ServerSetPriorityDone.sql
+│   └── tables
+│       ├── client.sql
+│       ├── client_account.sql
+│       ├── client_accounts_type.sql
+│       ├── repo_declaration.sql
+│       ├── repo_log.sql
+│       ├── repo_status.sql
+│       ├── server_list.sql
+│       ├── server_priority_declaration.sql
+│       ├── server_priority_instructions.sql
+│       ├── server_priority_log.sql
+│       ├── server_priority_status.sql
+│       └── server_secrets.sql
 └── docs # documentation
     ├── CHANGELOG.md
+    ├── ERD.svg
     ├── LICENSE
     └── README.md
 
-4 directories, 20 files
+7 directories, 45 files
 ```
