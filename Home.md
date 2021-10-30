@@ -1,3 +1,3 @@
 ## :octocat: Description :octocat:
-Repo containing the public part of the REST/API
-![createstructure/rest-createstructure](https://opengraph.githubassets.com/89434cc42d69e10769d8c223b5b9322efc6c632e4597a6c296b94ccfc43517fc/createstructure/rest-createstructure)
+This repository contains the REST API created for the createstructure service. To get more info about how it works and how can you can contribute, please go to the wiki.
+![createstructure/rest-createstructure](https://opengraph.githubassets.com/0b51e5257c0f1aa1f4baee451e6d18b0f5ac84487a259f4b6da45382b27fd9c0/createstructure/rest-createstructure)
