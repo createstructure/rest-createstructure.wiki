@@ -1,7 +1,7 @@
 ## :octocat: Directory structure :octocat:
 
 ```
-$GITHUB_REPOSITORY
+
 ├── bin # PHP source code
 │   ├── config # configuration file where to store passwords, tokens, ...
 │   │   ├── database.php
