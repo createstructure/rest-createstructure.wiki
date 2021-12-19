@@ -27,7 +27,6 @@
 │   ├── functions-procedures # folder containing all the needed functions and procedures
 │   │   ├── CreateRepo.sql
 │   │   ├── CreateServer.sql
-│   │   ├── CreateServerPriority.sql
 │   │   ├── CreateUpdateRemoveClient.sql
 │   │   ├── GetClient.sql
 │   │   ├── ServerGetJobInfo.sql
@@ -56,5 +55,5 @@
     ├── LICENSE
     └── README.md
 
-7 directories, 46 files
+7 directories, 45 files
 ```
