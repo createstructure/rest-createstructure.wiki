@@ -51,9 +51,11 @@
 │       └── server_secrets.sql
 └── docs # documentation
     ├── CHANGELOG.md
-    ├── ERD.svg
     ├── LICENSE
-    └── README.md
+    ├── README.md
+    ├── rest-createstructure-Class-UML.svg
+    ├── rest-createstructure-ER.svg
+    └── rest-createstructure.drawio
 
-7 directories, 45 files
+7 directories, 47 files
 ```
