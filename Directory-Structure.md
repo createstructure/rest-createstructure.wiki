@@ -11,6 +11,7 @@
 │   │   ├── action.php # interface for any of the other actions
 │   │   ├── auth.php
 │   │   ├── create_repo.php
+│   │   ├── create_server.php
 │   │   ├── help.php
 │   │   ├── server_get_job_info.php
 │   │   ├── server_get_priority.php
@@ -51,11 +52,12 @@
 │       └── server_secrets.sql
 └── docs # documentation
     ├── CHANGELOG.md
+    ├── ERD.svg
     ├── LICENSE
     ├── README.md
     ├── rest-createstructure-Class-UML.svg
     ├── rest-createstructure-ER.svg
     └── rest-createstructure.drawio
 
-7 directories, 47 files
+7 directories, 49 files
 ```
